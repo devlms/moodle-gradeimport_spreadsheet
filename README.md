@@ -2,6 +2,8 @@
 
 Upload the grade sheet you already keep, as an Excel (.xlsx) or LibreOffice (.ods) file, straight into the Moodle gradebook. No saving as CSV first, no encoding or separator to pick.
 
+![The import page: drop an Excel or LibreOffice file and preview the rows.](docs/screenshots/import.png)
+
 ## Why
 
 Moodle imports grades from CSV, but CSV is where grade imports go wrong:
