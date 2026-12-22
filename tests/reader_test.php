@@ -18,6 +18,7 @@ namespace gradeimport_spreadsheet;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\gradeimport_spreadsheet\reader::class)]
 /**
  * Tests for the spreadsheet reader.
  *

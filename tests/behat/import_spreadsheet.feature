@@ -25,7 +25,7 @@ Feature: Import grades from an Excel or LibreOffice file
 
   Scenario Outline: Grades from a spreadsheet file reach the gradebook
     Given I am on the "Course 1" "Course" page logged in as "teacher1"
-    And I navigate to "Spreadsheet file (Excel, LibreOffice)" import page in the course gradebook
+    And I navigate to "Excel or LibreOffice file" import page in the course gradebook
     And I upload "grade/import/spreadsheet/tests/fixtures/<file>" file to "File" filemanager
     And I click on "Upload grades" "button"
     And I should see "412.5"
@@ -47,7 +47,7 @@ Feature: Import grades from an Excel or LibreOffice file
 
   Scenario: A file that is not a spreadsheet is refused with a clear message
     Given I am on the "Course 1" "Course" page logged in as "teacher1"
-    And I navigate to "Spreadsheet file (Excel, LibreOffice)" import page in the course gradebook
+    And I navigate to "Excel or LibreOffice file" import page in the course gradebook
     And I upload "grade/import/spreadsheet/tests/fixtures/notaspreadsheet.xlsx" file to "File" filemanager
     When I click on "Upload grades" "button"
     Then I should see "This file could not be read as an Excel (.xlsx) or LibreOffice (.ods) spreadsheet."

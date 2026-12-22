@@ -26,7 +26,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['emptysheet'] = 'The first sheet of this file is empty. Put the header row and the grades on the first sheet.';
 $string['notaspreadsheet'] = 'This file could not be read as an Excel (.xlsx) or LibreOffice (.ods) spreadsheet. Save it again in one of these formats and upload it.';
-$string['pluginname'] = 'Spreadsheet file (Excel, LibreOffice)';
+$string['pluginname'] = 'Excel or LibreOffice file';
 $string['privacy:metadata'] = 'The spreadsheet grade import plugin does not store any personal data.';
 $string['spreadsheet:view'] = 'Import grades from a spreadsheet file';
 $string['toomanycells'] = 'The first sheet has {$a->rows} rows and {$a->columns} columns. This import reads at most {$a->maxrows} rows and {$a->maxcolumns} columns.';

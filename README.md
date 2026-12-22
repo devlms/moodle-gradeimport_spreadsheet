@@ -14,7 +14,7 @@ A spreadsheet file stores numbers as numbers. This plugin reads them as they are
 
 ## Use it
 
-1. In the course, go to **Grades > Import** and choose **Spreadsheet file (Excel, LibreOffice)**.
+1. In the course, go to **Grades > Import** and choose **Excel or LibreOffice file**.
 2. Upload the file. The first sheet is read: its first row holds the column names, each next row one student.
 3. Match the columns exactly as in core's CSV import (Map from, Map to, then each grade or feedback column), and upload.
 

@@ -18,6 +18,7 @@ namespace gradeimport_spreadsheet;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\gradeimport_spreadsheet\reader::class)]
 /**
  * End to end: a spreadsheet file becomes grades in the gradebook.
  *
